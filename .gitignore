@@ -1,0 +1,18 @@
+# Ignore raw and processed data
+data/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore Jupyter checkpoints
+*.ipynb_checkpoints/
+
+# Ignore large model files if needed
+*.pkl
+*.joblib
+*.h5
+
+# Ignore logs/temp files
+*.log
+*.tmp

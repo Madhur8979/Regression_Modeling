@@ -1,0 +1,14 @@
+# Core scientific libraries
+numpy
+pandas
+scikit-learn
+xgboost
+matplotlib
+seaborn
+
+# Jupyter support
+jupyter
+notebook
+
+# Optional (if you use JSON/YAML configs or logging)
+pyyaml
